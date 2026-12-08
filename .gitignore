@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# Dependencies
+node_modules/
+.next/
+
+# Freebuff
+.freebuff/
+freebuff/
+
+# Environment
+.env
+.env.local
+.env.*.local
